@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0035-search-insert-position) |
+| [0042-trapping-rain-water](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0066-plus-one) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - created using 
 | [0015-3sum](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0125-valid-palindrome) |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0877-stone-game](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/Saiprasadpadhy/Leetcode/tree/master/1025-divisor-game) |
@@ -234,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0155-min-stack](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0232-implement-queue-using-stacks) |
@@ -335,4 +339,8 @@ A collection of LeetCode questions to ace the coding interview! - created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0232-implement-queue-using-stacks) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Saiprasadpadhy/Leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
